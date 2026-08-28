@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🃏</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Euchre AI Studio — Gemini 3.7 Strategic Card Table</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #0c131d;
+        color: #f1f5f9;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+      }
+      .font-cinzel { font-family: 'Cinzel', serif; }
+      .font-mono { font-family: 'JetBrains Mono', monospace; }
+      .felt-table {
+        background: radial-gradient(circle at 50% 50%, #114227 0%, #082917 70%, #03140b 100%);
+        box-shadow: inset 0 0 120px rgba(0,0,0,0.8), 0 20px 50px rgba(0,0,0,0.9);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

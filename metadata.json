@@ -1,0 +1,5 @@
+{
+  "name": "Euchre AI Studio",
+  "description": "Classic 4-player Midwest trick-taking card game with intelligent Gemini 3.7 AI partners, dynamic trump bidding, and strategic card table commentary.",
+  "requestFramePermissions": []
+}
