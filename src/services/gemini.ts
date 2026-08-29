@@ -1,5 +1,5 @@
 import { GoogleGenAI } from '@google/genai';
-import { Card, Suit, PlayerId, GameState } from '../types/euchre';
+import { Card, Suit, GameState } from '../types/euchre';
 import { SUIT_SYMBOLS } from '../engine/euchre';
 
 export class EuchreGeminiCoach {

@@ -1,4 +1,4 @@
-import { Card, Suit, Rank, PlayerId, GameState, Trick, PlayedCard } from '../types/euchre';
+import { Card, Suit, Rank, PlayerId, Trick } from '../types/euchre';
 
 export const SUITS: Suit[] = ['SPADES', 'HEARTS', 'DIAMONDS', 'CLUBS'];
 export const RANKS: Rank[] = ['9', '10', 'J', 'Q', 'K', 'A'];
@@ -86,7 +86,7 @@ export function createDeck(): Card[] {
       deck.push({ id: `${suit}-${rank}`, suit, rank });
     }
   }
-  // Fisher-Yates Shuffle with NIST entropy
+  // Fisher-Yates Shuffle with deterministic entropy
   for (let i = deck.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [deck[i], deck[j]] = [deck[j], deck[i]];
@@ -180,7 +180,7 @@ export function chooseAiCardToPlay(
   }
 
   // Try to win with lowest possible winning card
-  let currentTopPower = Math.max(...trick.cards.map(pc => getCardPower(pc.card, trump, trick.leadSuit)));
+  const currentTopPower = Math.max(...trick.cards.map(pc => getCardPower(pc.card, trump, trick.leadSuit)));
   const winningCards = legalCards.filter(c => getCardPower(c, trump, trick.leadSuit) > currentTopPower);
 
   if (winningCards.length > 0) {

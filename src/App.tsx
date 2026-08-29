@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { GameState, Card, Suit, PlayerId, GamePhase } from './types/euchre';
+import { GameState, Card, Suit, PlayerId } from './types/euchre';
 import {
   createDeck,
   SUITS,
@@ -13,7 +13,7 @@ import {
 import { CardComponent } from './components/CardComponent';
 import { ScoreBoard } from './components/ScoreBoard';
 import { EuchreGeminiCoach } from './services/gemini';
-import { Sparkles, RefreshCw, Volume2, VolumeX, MessageSquare, Play } from 'lucide-react';
+import { Sparkles, RefreshCw, Play } from 'lucide-react';
 
 const coach = new EuchreGeminiCoach();
 
@@ -44,7 +44,6 @@ export const App: React.FC = () => {
   });
 
   const [aiComment, setAiComment] = useState<string>("Welcome partner! Ready to take 5 tricks?");
-  const [isAiThinking, setIsAiThinking] = useState(false);
 
   // Start fresh hand
   const startNewHand = () => {

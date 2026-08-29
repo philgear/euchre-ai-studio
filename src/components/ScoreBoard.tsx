@@ -1,6 +1,7 @@
 import React from 'react';
-import { GameState, SUIT_SYMBOLS } from '../types/euchre';
-import { Trophy, Shield, Sparkles } from 'lucide-react';
+import { GameState } from '../types/euchre';
+import { SUIT_SYMBOLS } from '../engine/euchre';
+import { Trophy, Shield } from 'lucide-react';
 
 interface ScoreBoardProps {
   state: GameState;
